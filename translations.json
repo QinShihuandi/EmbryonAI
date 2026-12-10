@@ -1,0 +1,1380 @@
+{
+  "Выберите эмбрион": {"en":"Select an embryo","uk":"Оберіть ембріон","sv":"Välj ett embryo"},
+  "Клавиши": {"en":"Use","uk":"Клавіші","sv":"Använd"},
+  "для переключения": {"en":"to switch","uk":"для перемикання","sv":"för att växla"},
+  "Карточки можно прокручивать": {"en":"Scroll to see more embryos","uk":"Картки можна прокручувати","sv":"Rulla för att se fler embryon"},
+  "Как читать морфологическую запись": {"en":"Reading a morphology grade","uk":"Як читати морфологічний запис","sv":"Så läser du morfologibedömningen"},
+  "Расшифровка демонстрационной записи": {"en":"Breakdown of the demonstration grade","uk":"Розшифрування демонстраційного запису","sv":"Förklaring av exempelbedömningen"},
+  "В этом примере цифра обозначает стадию, первая и вторая буквы — категории двух клеточных компонентов. Все значения заданы вручную": {"en":"In this example, the number denotes the stage; the first and second letters are the categories of the two cell components. All values are set manually","uk":"У цьому прикладі цифра позначає стадію, перша та друга літери — категорії двох клітинних компонентів. Усі значення задані вручну","sv":"I exemplet anger siffran stadiet och de två bokstäverna kategorierna för de två cellkomponenterna. Alla värden är manuellt angivna"},
+  "Морфологическая запись и условный балл показаны отдельно. Переводить их в вероятность клинического исхода нельзя": {"en":"The morphology grade and illustrative score are shown separately. They cannot be converted into the probability of a clinical outcome","uk":"Морфологічний запис та умовний бал показані окремо. Перетворювати їх на ймовірність клінічного результату не можна","sv":"Morfologibedömningen och exempelpoängen visas separat. De kan inte omvandlas till en sannolikhet för ett kliniskt utfall"},
+  "Только различия": {"en":"Differences only","uk":"Лише відмінності","sv":"Endast skillnader"},
+  "Режим относится к морфологическим признакам": {"en":"Applies to morphological features","uk":"Режим стосується морфологічних ознак","sv":"Gäller morfologiska egenskaper"},
+  "Различие": {"en":"Different","uk":"Відмінність","sv":"Skillnad"},
+  "Показаны только различающиеся признаки": {"en":"Only differing features are shown","uk":"Показано лише відмінні ознаки","sv":"Endast egenskaper som skiljer sig visas"},
+  "Показаны все признаки": {"en":"All features are shown","uk":"Показано всі ознаки","sv":"Alla egenskaper visas"},
+  "исследуемая AI-платформа для эмбриологии": {
+    "en": "research AI platform for embryology",
+    "uk": "дослідницька AI-платформа для ембріології",
+    "sv": "AI-plattform för forskning inom embryologi"
+  },
+  "исследует AI-поддержку оценки эмбрионов. Изучите сравнение и объяснимый отчёт на синтетическом примере без регистрации": {
+    "en": "explores AI support for embryo assessment. Explore comparisons and an explainable report using a synthetic example, without registration",
+    "uk": "досліджує AI-підтримку оцінювання ембріонів. Перегляньте порівняння та пояснюваний звіт на синтетичному прикладі без реєстрації",
+    "sv": "undersöker AI-stöd för embryobedömning. Utforska jämförelser och en förklarbar rapport med ett syntetiskt exempel, utan registrering"
+  },
+  "поддержка оценки эмбрионов": {
+    "en": "support for embryo assessment",
+    "uk": "підтримка оцінювання ембріонів",
+    "sv": "stöd för embryobedömning"
+  },
+  "Исследуемая платформа для IVF-клиник, лабораторий и научных команд. Открытое демо на синтетических данных": {
+    "en": "A research platform for IVF clinics, laboratories and research teams. An open demo using synthetic data",
+    "uk": "Дослідницька платформа для IVF-клінік, лабораторій і наукових команд. Відкрите демо на синтетичних даних",
+    "sv": "En forskningsplattform för IVF-kliniker, laboratorier och forskargrupper. En öppen demo med syntetiska data"
+  },
+  "Перейти к содержимому": {
+    "en": "Skip to content",
+    "uk": "Перейти до вмісту",
+    "sv": "Hoppa till innehållet"
+  },
+  "главная": {
+    "en": "home",
+    "uk": "головна",
+    "sv": "startsida"
+  },
+  "Основная навигация": {
+    "en": "Main navigation",
+    "uk": "Основна навігація",
+    "sv": "Huvudmeny"
+  },
+  "Подход": {
+    "en": "Approach",
+    "uk": "Підхід",
+    "sv": "Arbetssätt"
+  },
+  "Объяснимость": {
+    "en": "Explainability",
+    "uk": "Пояснюваність",
+    "sv": "Förklarbarhet"
+  },
+  "Статус проекта": {
+    "en": "Project status",
+    "uk": "Статус проєкту",
+    "sv": "Projektstatus"
+  },
+  "Посмотреть демо": {
+    "en": "Explore the demo",
+    "uk": "Переглянути демо",
+    "sv": "Utforska demon"
+  },
+  "ИССЛЕДУЕМАЯ ПЛАТФОРМА": {
+    "en": "RESEARCH PLATFORM",
+    "uk": "ДОСЛІДНИЦЬКА ПЛАТФОРМА",
+    "sv": "FORSKNINGSPLATTFORM"
+  },
+  "поддержка": {
+    "en": "support for",
+    "uk": "підтримка",
+    "sv": "stöd för"
+  },
+  "оценки эмбрионов": {
+    "en": "embryo assessment",
+    "uk": "оцінювання ембріонів",
+    "sv": "embryobedömning"
+  },
+  "В контексте": {
+    "en": "In the context",
+    "uk": "У контексті",
+    "sv": "Med stöd"
+  },
+  "вашей экспертизы": {
+    "en": "of your expertise",
+    "uk": "вашої експертизи",
+    "sv": "av din expertis"
+  },
+  "исследует, как искусственный интеллект может помочь специалистам сопоставлять данные и понимать основания оценки": {
+    "en": "explores how artificial intelligence can help specialists compare data and understand the basis of an assessment",
+    "uk": "досліджує, як штучний інтелект може допомогти фахівцям зіставляти дані та розуміти підстави оцінювання",
+    "sv": "undersöker hur artificiell intelligens kan hjälpa specialister att jämföra data och förstå grunderna för en bedömning"
+  },
+  "Для IVF-клиник, эмбриологических лабораторий и исследовательских команд": {
+    "en": "For IVF clinics, embryology laboratories and research teams",
+    "uk": "Для IVF-клінік, ембріологічних лабораторій і дослідницьких команд",
+    "sv": "För IVF-kliniker, embryologiska laboratorier och forskargrupper"
+  },
+  "Без регистрации": {
+    "en": "No registration",
+    "uk": "Без реєстрації",
+    "sv": "Ingen registrering"
+  },
+  "На синтетическом примере": {
+    "en": "Using a synthetic example",
+    "uk": "На синтетичному прикладі",
+    "sv": "Med ett syntetiskt exempel"
+  },
+  "Пример структуры анализа на демонстрационных данных": {
+    "en": "Example analysis structure using demonstration data",
+    "uk": "Приклад структури аналізу на демонстраційних даних",
+    "sv": "Exempel på analysstruktur med demonstrationsdata"
+  },
+  "РАБОЧАЯ ОБЛАСТЬ": {
+    "en": "WORKSPACE",
+    "uk": "РОБОЧИЙ ПРОСТІР",
+    "sv": "ARBETSYTA"
+  },
+  "Демо": {
+    "en": "Demo",
+    "uk": "Демо",
+    "sv": "Demo"
+  },
+  "Синтетический случай": {
+    "en": "Synthetic case",
+    "uk": "Синтетичний випадок",
+    "sv": "Syntetiskt fall"
+  },
+  "Понять оценку": {
+    "en": "Understand the assessment",
+    "uk": "Зрозуміти оцінку",
+    "sv": "Förstå bedömningen"
+  },
+  "Увидеть основания": {
+    "en": "See the reasoning",
+    "uk": "Побачити підстави",
+    "sv": "Se grunderna"
+  },
+  "Схема связей между морфологией, сравнением и отчётом": {
+    "en": "Diagram linking morphology, comparison and the report",
+    "uk": "Схема зв’язків між морфологією, порівнянням і звітом",
+    "sv": "Diagram över sambanden mellan morfologi, jämförelse och rapport"
+  },
+  "Морфология": {
+    "en": "Morphology",
+    "uk": "Морфологія",
+    "sv": "Morfologi"
+  },
+  "Сравнение": {
+    "en": "Comparison",
+    "uk": "Порівняння",
+    "sv": "Jämförelse"
+  },
+  "Объяснение": {
+    "en": "Explanation",
+    "uk": "Пояснення",
+    "sv": "Förklaring"
+  },
+  "Данные становятся": {
+    "en": "Data becomes",
+    "uk": "Дані набувають",
+    "sv": "Data får"
+  },
+  "понятной структурой": {
+    "en": "a clear structure",
+    "uk": "зрозумілої структури",
+    "sv": "en tydlig struktur"
+  },
+  "Эмбрион": {
+    "en": "Embryo",
+    "uk": "Ембріон",
+    "sv": "Embryo"
+  },
+  "Условный балл · демо": {
+    "en": "Illustrative score · demo",
+    "uk": "Умовний бал · демо",
+    "sv": "Exempelpoäng · demo"
+  },
+  "Задан для примера": {
+    "en": "Set for illustration",
+    "uk": "Задано для прикладу",
+    "sv": "Angivet som exempel"
+  },
+  "Не вероятность исхода": {
+    "en": "Not an outcome probability",
+    "uk": "Не ймовірність результату",
+    "sv": "Ingen sannolikhet för utfall"
+  },
+  "Решение остаётся за специалистом": {
+    "en": "The decision stays with the specialist",
+    "uk": "Рішення залишається за фахівцем",
+    "sv": "Specialisten fattar beslutet"
+  },
+  "СОЗДАЁТСЯ ДЛЯ": {
+    "en": "DESIGNED FOR",
+    "uk": "СТВОРЮЄТЬСЯ ДЛЯ",
+    "sv": "UTVECKLAS FÖR"
+  },
+  "клиник": {
+    "en": "clinics",
+    "uk": "клінік",
+    "sv": "kliniker"
+  },
+  "Эмбриологических лабораторий": {
+    "en": "Embryology laboratories",
+    "uk": "Ембріологічних лабораторій",
+    "sv": "Embryologiska laboratorier"
+  },
+  "Исследовательских команд": {
+    "en": "Research teams",
+    "uk": "Дослідницьких команд",
+    "sv": "Forskargrupper"
+  },
+  "ПОДХОД": {
+    "en": "APPROACH",
+    "uk": "ПІДХІД",
+    "sv": "ARBETSSÄTT"
+  },
+  "Сложные данные": {
+    "en": "Complex data",
+    "uk": "Складні дані",
+    "sv": "Komplexa data"
+  },
+  "Последовательный разбор": {
+    "en": "A structured review",
+    "uk": "Послідовний розбір",
+    "sv": "En strukturerad genomgång"
+  },
+  "Оценка эмбриона объединяет морфологию, динамику развития и опыт эмбриолога. Отдельный показатель не раскрывает всей картины": {
+    "en": "Embryo assessment combines morphology, development over time and the expertise of an embryologist. A single measure cannot show the whole picture",
+    "uk": "Оцінювання ембріона поєднує морфологію, динаміку розвитку та досвід ембріолога. Окремий показник не розкриває всієї картини",
+    "sv": "Embryobedömning förenar morfologi, utveckling över tid och embryologens erfarenhet. Ett enskilt mått visar inte hela bilden"
+  },
+  "Мы исследуем подход, который помогает сопоставить наблюдения, увидеть различия и сохранить клинический контекст. Его полезность для практики ещё предстоит проверить": {
+    "en": "We are exploring an approach that helps compare observations, identify differences and retain clinical context. Its practical value still needs to be evaluated",
+    "uk": "Ми досліджуємо підхід, який допомагає зіставляти спостереження, бачити відмінності та зберігати клінічний контекст. Його користь для практики ще належить перевірити",
+    "sv": "Vi undersöker ett arbetssätt som hjälper till att jämföra observationer, se skillnader och bevara det kliniska sammanhanget. Nyttan i praktiken återstår att utvärdera"
+  },
+  "Сопоставить данные": {
+    "en": "Compare data",
+    "uk": "Зіставити дані",
+    "sv": "Jämför data"
+  },
+  "Изображения, морфологические признаки и, при наличии, динамика развития": {
+    "en": "Images, morphological features and, where available, development over time",
+    "uk": "Зображення, морфологічні ознаки та, за наявності, динаміка розвитку",
+    "sv": "Bilder, morfologiska egenskaper och, när det finns, utveckling över tid"
+  },
+  "В демо: заданные признаки": {
+    "en": "In the demo: predefined features",
+    "uk": "У демо: задані ознаки",
+    "sv": "I demon: fördefinierade egenskaper"
+  },
+  "Разобрать оценку": {
+    "en": "Review the assessment",
+    "uk": "Розібрати оцінку",
+    "sv": "Granska bedömningen"
+  },
+  "Сравнение эмбрионов с указанием факторов, уверенности модели и ограничений": {
+    "en": "Embryo comparison with factors, model confidence and limitations",
+    "uk": "Порівняння ембріонів із зазначенням чинників, упевненості моделі та обмежень",
+    "sv": "Jämförelse av embryon med faktorer, modellens säkerhet och begränsningar"
+  },
+  "В демо: пример структуры отчёта": {
+    "en": "In the demo: an example report structure",
+    "uk": "У демо: приклад структури звіту",
+    "sv": "I demon: exempel på rapportstruktur"
+  },
+  "Сохранить роль эксперта": {
+    "en": "Keep the expert in control",
+    "uk": "Зберегти роль експерта",
+    "sv": "Bevara expertens roll"
+  },
+  "Специалист рассматривает анализ вместе с данными случая и собственной оценкой": {
+    "en": "The specialist considers the analysis alongside the case data and their own assessment",
+    "uk": "Фахівець розглядає аналіз разом із даними випадку та власною оцінкою",
+    "sv": "Specialisten väger samman analysen med falluppgifter och sin egen bedömning"
+  },
+  "Клиническое решение — за человеком": {
+    "en": "Clinical decisions remain human decisions",
+    "uk": "Клінічне рішення — за людиною",
+    "sv": "Människan fattar det kliniska beslutet"
+  },
+  "ОБЪЯСНИМОСТЬ": {
+    "en": "EXPLAINABILITY",
+    "uk": "ПОЯСНЮВАНІСТЬ",
+    "sv": "FÖRKLARBARHET"
+  },
+  "За оценкой": {
+    "en": "Every assessment",
+    "uk": "За оцінкою",
+    "sv": "Varje bedömning"
+  },
+  "должно быть": {
+    "en": "needs an",
+    "uk": "має бути",
+    "sv": "behöver en"
+  },
+  "объяснение": {
+    "en": "explanation",
+    "uk": "пояснення",
+    "sv": "förklaring"
+  },
+  "Важен не только порядок в списке. Важно понимать, на каких данных он основан и чего система не знает": {
+    "en": "The order in a list is only part of the picture. It matters which data support it and what the system does not know",
+    "uk": "Важливий не лише порядок у списку. Важливо розуміти, на яких даних він ґрунтується і чого система не знає",
+    "sv": "Ordningen i en lista är bara en del av bilden. Det är viktigt att förstå vilka data den bygger på och vad systemet inte vet"
+  },
+  "Изучить пример отчёта": {
+    "en": "Explore an example report",
+    "uk": "Переглянути приклад звіту",
+    "sv": "Utforska en exempelrapport"
+  },
+  "СТРУКТУРА ОТЧЁТА": {
+    "en": "REPORT STRUCTURE",
+    "uk": "СТРУКТУРА ЗВІТУ",
+    "sv": "RAPPORTSTRUKTUR"
+  },
+  "Основания оценки": {
+    "en": "Basis of the assessment",
+    "uk": "Підстави оцінювання",
+    "sv": "Grunder för bedömningen"
+  },
+  "Морфологические признаки и источник каждого наблюдения": {
+    "en": "Morphological features and the source of each observation",
+    "uk": "Морфологічні ознаки та джерело кожного спостереження",
+    "sv": "Morfologiska egenskaper och källan till varje observation"
+  },
+  "Уверенность и неизвестное": {
+    "en": "Confidence and unknowns",
+    "uk": "Упевненість і невідоме",
+    "sv": "Säkerhet och okända faktorer"
+  },
+  "В этом демо уверенность не рассчитана. Клинические исходы неизвестны": {
+    "en": "Model confidence is not calculated in this demo. Clinical outcomes are unknown",
+    "uk": "У цьому демо впевненість не розрахована. Клінічні результати невідомі",
+    "sv": "Modellens säkerhet beräknas inte i denna demo. Kliniska utfall är okända"
+  },
+  "Пределы интерпретации": {
+    "en": "Limits of interpretation",
+    "uk": "Межі інтерпретації",
+    "sv": "Tolkningens begränsningar"
+  },
+  "Что не учтено и что требует проверки специалистом": {
+    "en": "What is not considered and what requires specialist review",
+    "uk": "Що не враховано і що потребує перевірки фахівцем",
+    "sv": "Vad som inte ingår och vad en specialist behöver granska"
+  },
+  "Пример интерфейса. AI-модель не запускалась": {
+    "en": "Interface example. No AI model has been run",
+    "uk": "Приклад інтерфейсу. AI-модель не запускалася",
+    "sv": "Gränssnittsexempel. Ingen AI-modell har körts"
+  },
+  "СТАТУС ПРОЕКТА": {
+    "en": "PROJECT STATUS",
+    "uk": "СТАТУС ПРОЄКТУ",
+    "sv": "PROJEKTSTATUS"
+  },
+  "Прозрачно о том": {
+    "en": "A clear view of",
+    "uk": "Відкрито про те",
+    "sv": "En tydlig bild av"
+  },
+  "где мы сейчас": {
+    "en": "where we are today",
+    "uk": "де ми зараз",
+    "sv": "var vi står i dag"
+  },
+  "исследовательский проект. Представленное демо показывает логику взаимодействия; клиническая эффективность платформы не подтверждена в документации": {
+    "en": "a research project. This demo illustrates the interaction flow; the documentation does not establish the clinical effectiveness of the platform",
+    "uk": "дослідницький проєкт. Це демо показує логіку взаємодії; клінічна ефективність платформи не підтверджена в документації",
+    "sv": "ett forskningsprojekt. Demon visar hur gränssnittet fungerar; plattformens kliniska effekt är inte styrkt i dokumentationen"
+  },
+  "Доступно в демо": {
+    "en": "Available in the demo",
+    "uk": "Доступно в демо",
+    "sv": "Tillgängligt i demon"
+  },
+  "Проверить сценарий работы": {
+    "en": "Explore the workflow",
+    "uk": "Перевірити сценарій роботи",
+    "sv": "Utforska arbetsflödet"
+  },
+  "Синтетический случай, пять эмбрионов, сравнение заданных признаков и пример объяснимого отчёта": {
+    "en": "A synthetic case, five embryos, comparison of predefined features and an example explainable report",
+    "uk": "Синтетичний випадок, п’ять ембріонів, порівняння заданих ознак і приклад пояснюваного звіту",
+    "sv": "Ett syntetiskt fall, fem embryon, jämförelse av fördefinierade egenskaper och en förklarbar exempelrapport"
+  },
+  "Планируемые возможности": {
+    "en": "Planned capabilities",
+    "uk": "Заплановані можливості",
+    "sv": "Planerade funktioner"
+  },
+  "Работать с данными": {
+    "en": "Work with data",
+    "uk": "Працювати з даними",
+    "sv": "Arbeta med data"
+  },
+  "Приём изображений и time-lapse, модельный анализ, интеграции и объяснение рассчитанных результатов": {
+    "en": "Image and time-lapse input, model analysis, integrations and explanations of calculated results",
+    "uk": "Приймання зображень і time-lapse, модельний аналіз, інтеграції та пояснення розрахованих результатів",
+    "sv": "Inläsning av bilder och time-lapse, modellanalys, integrationer och förklaringar av beräknade resultat"
+  },
+  "Будущие исследования": {
+    "en": "Future research",
+    "uk": "Майбутні дослідження",
+    "sv": "Framtida forskning"
+  },
+  "Проверить клиническую ценность": {
+    "en": "Evaluate clinical value",
+    "uk": "Перевірити клінічну цінність",
+    "sv": "Utvärdera klinisk nytta"
+  },
+  "Мультимодальные модели и прогноз исходов, включая имплантацию, беременность и рождение ребёнка": {
+    "en": "Multimodal models and outcome prediction, including implantation, pregnancy and live birth",
+    "uk": "Мультимодальні моделі та прогноз результатів, зокрема імплантації, вагітності й народження дитини",
+    "sv": "Multimodala modeller och prognoser för utfall, inklusive implantation, graviditet och levande födsel"
+  },
+  "Что необходимо до клинического применения": {
+    "en": "What is needed before clinical use",
+    "uk": "Що потрібно до клінічного застосування",
+    "sv": "Vad som krävs före klinisk användning"
+  },
+  "Определить целевые исходы и протокол исследования, оценить качество и происхождение данных, проверить модель на независимых данных из разных лабораторий": {
+    "en": "Define target outcomes and a study protocol, assess data quality and provenance, and evaluate the model on independent data from different laboratories",
+    "uk": "Визначити цільові результати та протокол дослідження, оцінити якість і походження даних, перевірити модель на незалежних даних із різних лабораторій",
+    "sv": "Definiera utfall och studieprotokoll, bedöma datakvalitet och ursprung samt utvärdera modellen med oberoende data från olika laboratorier"
+  },
+  "Отдельно оценить воспроизводимость, калибровку уверенности, различия между группами, безопасность и применимые регуляторные требования. Это необходимые направления работы, а не уже пройденная валидация": {
+    "en": "Separately assess reproducibility, confidence calibration, differences between groups, safety and applicable regulatory requirements. These are necessary areas of work, not completed validation",
+    "uk": "Окремо оцінити відтворюваність, калібрування впевненості, відмінності між групами, безпеку та застосовні регуляторні вимоги. Це необхідні напрями роботи, а не вже пройдена валідація",
+    "sv": "Utvärdera även reproducerbarhet, kalibrering av modellens säkerhet, skillnader mellan grupper, säkerhet och tillämpliga regulatoriska krav. Detta är arbete som behöver göras, inte genomförd validering"
+  },
+  "Влияние на частоту беременности, число IVF-циклов и вероятность рождения ребёнка требует научного и клинического подтверждения": {
+    "en": "Effects on pregnancy rates, the number of IVF cycles and the probability of live birth require scientific and clinical evidence",
+    "uk": "Вплив на частоту вагітності, кількість IVF-циклів та ймовірність народження дитини потребує наукового й клінічного підтвердження",
+    "sv": "Effekter på graviditetsfrekvens, antal IVF-cykler och sannolikheten för levande födsel kräver vetenskapliga och kliniska belägg"
+  },
+  "ИЗУЧИТЕ ПОДХОД НА ПРАКТИКЕ": {
+    "en": "EXPLORE THE APPROACH IN PRACTICE",
+    "uk": "ДОСЛІДІТЬ ПІДХІД НА ПРАКТИЦІ",
+    "sv": "UTFORSKA ARBETSSÄTTET I PRAKTIKEN"
+  },
+  "От сравнения": {
+    "en": "From comparison",
+    "uk": "Від порівняння",
+    "sv": "Från jämförelse"
+  },
+  "к пониманию": {
+    "en": "to understanding",
+    "uk": "до розуміння",
+    "sv": "till förståelse"
+  },
+  "Один синтетический случай. Полный путь по демо": {
+    "en": "One synthetic case. The complete demo journey",
+    "uk": "Один синтетичний випадок. Повний шлях у демо",
+    "sv": "Ett syntetiskt fall. Hela vägen genom demon"
+  },
+  "Исследуемая AI-поддержка": {
+    "en": "AI support under investigation",
+    "uk": "Досліджувана AI-підтримка",
+    "sv": "AI-stöd under utveckling"
+  },
+  "Окончательное клиническое решение принимает специалист": {
+    "en": "The specialist makes the final clinical decision",
+    "uk": "Остаточне клінічне рішення ухвалює фахівець",
+    "sv": "Specialisten fattar det slutliga kliniska beslutet"
+  },
+  "Документация проекта": {
+    "en": "Project documentation",
+    "uk": "Документація проєкту",
+    "sv": "Projektdokumentation"
+  },
+  "Интерактивное демо": {
+    "en": "Interactive demo",
+    "uk": "Інтерактивне демо",
+    "sv": "Interaktiv demo"
+  },
+  "Изучите синтетический случай, сравните пять эмбрионов и откройте пример объяснимого отчёта EnbryonAI. AI-модель не запускается": {
+    "en": "Explore a synthetic case, compare five embryos and open an example explainable EnbryonAI report. No AI model is run",
+    "uk": "Дослідіть синтетичний випадок, порівняйте п’ять ембріонів і відкрийте приклад пояснюваного звіту EnbryonAI. AI-модель не запускається",
+    "sv": "Utforska ett syntetiskt fall, jämför fem embryon och öppna en förklarbar exempelrapport från EnbryonAI. Ingen AI-modell körs"
+  },
+  "Перейти к рабочей области": {
+    "en": "Skip to workspace",
+    "uk": "Перейти до робочого простору",
+    "sv": "Hoppa till arbetsytan"
+  },
+  "О платформе": {
+    "en": "About the platform",
+    "uk": "Про платформу",
+    "sv": "Om plattformen"
+  },
+  "ДЕМОНСТРАЦИОННЫЙ СЛУЧАЙ": {
+    "en": "DEMONSTRATION CASE",
+    "uk": "ДЕМОНСТРАЦІЙНИЙ ВИПАДОК",
+    "sv": "DEMONSTRATIONSFALL"
+  },
+  "Синтетические данные": {
+    "en": "Synthetic data",
+    "uk": "Синтетичні дані",
+    "sv": "Syntetiska data"
+  },
+  "Разделы демо": {
+    "en": "Demo navigation",
+    "uk": "Розділи демо",
+    "sv": "Demomeny"
+  },
+  "Обзор": {
+    "en": "Overview",
+    "uk": "Огляд",
+    "sv": "Översikt"
+  },
+  "Отчёт": {
+    "en": "Report",
+    "uk": "Звіт",
+    "sv": "Rapport"
+  },
+  "Исследовательский прототип": {
+    "en": "Research prototype",
+    "uk": "Дослідницький прототип",
+    "sv": "Forskningsprototyp"
+  },
+  "Демо показывает интерфейс": {
+    "en": "This demo illustrates the interface",
+    "uk": "Демо показує інтерфейс",
+    "sv": "Demon visar gränssnittet"
+  },
+  "Клинические решения здесь не принимаются": {
+    "en": "No clinical decisions are made here",
+    "uk": "Клінічні рішення тут не ухвалюються",
+    "sv": "Här fattas inga kliniska beslut"
+  },
+  "Статус и ограничения": {
+    "en": "Status and limitations",
+    "uk": "Статус і обмеження",
+    "sv": "Status och begränsningar"
+  },
+  "Рабочая область": {
+    "en": "Workspace",
+    "uk": "Робочий простір",
+    "sv": "Arbetsyta"
+  },
+  "Без медицинских данных": {
+    "en": "No medical data",
+    "uk": "Без медичних даних",
+    "sv": "Inga medicinska data"
+  },
+  "Синтетический пример": {
+    "en": "Synthetic example",
+    "uk": "Синтетичний приклад",
+    "sv": "Syntetiskt exempel"
+  },
+  "Все признаки и баллы заданы вручную. AI-модель не запускалась": {
+    "en": "All features and scores are set manually. No AI model has been run",
+    "uk": "Усі ознаки та бали задані вручну. AI-модель не запускалася",
+    "sv": "Alla egenskaper och poäng är manuellt angivna. Ingen AI-modell har körts"
+  },
+  "Что доступно": {
+    "en": "What is available",
+    "uk": "Що доступно",
+    "sv": "Vad är tillgängligt"
+  },
+  "Демонстрационный интерфейс": {
+    "en": "Demonstration interface",
+    "uk": "Демонстраційний інтерфейс",
+    "sv": "Demonstrationsgränssnitt"
+  },
+  "Окончательное клиническое решение принимает квалифицированный специалист": {
+    "en": "A qualified specialist makes the final clinical decision",
+    "uk": "Остаточне клінічне рішення ухвалює кваліфікований фахівець",
+    "sv": "En kvalificerad specialist fattar det slutliga kliniska beslutet"
+  },
+  "О ДЕМОНСТРАЦИИ": {
+    "en": "ABOUT THE DEMO",
+    "uk": "ПРО ДЕМОНСТРАЦІЮ",
+    "sv": "OM DEMON"
+  },
+  "Закрыть окно": {
+    "en": "Close dialog",
+    "uk": "Закрити вікно",
+    "sv": "Stäng dialogrutan"
+  },
+  "Исследуйте интерфейс": {
+    "en": "Explore the interface",
+    "uk": "Дослідіть інтерфейс",
+    "sv": "Utforska gränssnittet"
+  },
+  "на открытом примере": {
+    "en": "with an open example",
+    "uk": "на відкритому прикладі",
+    "sv": "med ett öppet exempel"
+  },
+  "полностью вымышленный случай, не связанный с реальным пациентом. Все характеристики и условные баллы заданы в сценарии": {
+    "en": "a completely fictional case with no connection to a real patient. All characteristics and illustrative scores are predefined in the scenario",
+    "uk": "повністю вигаданий випадок, не пов’язаний із реальним пацієнтом. Усі характеристики та умовні бали задані в сценарії",
+    "sv": "ett helt fiktivt fall utan koppling till en verklig patient. Alla egenskaper och exempelpoäng är fördefinierade i scenariot"
+  },
+  "Можно попробовать": {
+    "en": "What you can try",
+    "uk": "Що можна спробувати",
+    "sv": "Det här kan du prova"
+  },
+  "Выбрать один из пяти эмбрионов, изучить схему морфологии, сопоставить признаки и открыть демонстрационный отчёт": {
+    "en": "Select one of five embryos, explore the morphology diagram, compare features and open a demonstration report",
+    "uk": "Обрати один із п’яти ембріонів, дослідити схему морфології, зіставити ознаки та відкрити демонстраційний звіт",
+    "sv": "Välj ett av fem embryon, utforska morfologidiagrammet, jämför egenskaper och öppna en demonstrationsrapport"
+  },
+  "За пределами демо": {
+    "en": "Beyond this demo",
+    "uk": "Поза межами демо",
+    "sv": "Utanför demon"
+  },
+  "Загрузка медицинских данных, AI-анализ, time-lapse, расчёт уверенности, прогноз клинических исходов и экспорт отчётов не подключены": {
+    "en": "Medical data upload, AI analysis, time-lapse, confidence calculation, clinical outcome prediction and report export are not connected",
+    "uk": "Завантаження медичних даних, AI-аналіз, time-lapse, розрахунок упевненості, прогноз клінічних результатів та експорт звітів не підключені",
+    "sv": "Uppladdning av medicinska data, AI-analys, time-lapse, beräkning av modellens säkerhet, prognoser för kliniska utfall och rapportexport är inte anslutna"
+  },
+  "Демо не предназначено для клинического применения": {
+    "en": "This demo is not intended for clinical use",
+    "uk": "Демо не призначене для клінічного застосування",
+    "sv": "Demon är inte avsedd för klinisk användning"
+  },
+  "Перейти к изучению": {
+    "en": "Start exploring",
+    "uk": "Почати дослідження",
+    "sv": "Börja utforska"
+  },
+  "Для интерактивного демо нужен": {
+    "en": "The interactive demo requires",
+    "uk": "Для інтерактивного демо потрібен",
+    "sv": "Den interaktiva demon kräver"
+  },
+  "Описание проекта доступно на главной": {
+    "en": "The project description is available on the home page",
+    "uk": "Опис проєкту доступний на головній",
+    "sv": "Projektbeskrivningen finns på startsidan"
+  },
+  "Расширенная бластоциста": {
+    "en": "Expanded blastocyst",
+    "uk": "Розширена бластоциста",
+    "sv": "Expanderad blastocyst"
+  },
+  "Условно: группа клеток различима, менее компактна": {
+    "en": "Illustrative: a distinct, less compact group of cells",
+    "uk": "Умовно: група клітин помітна, менш компактна",
+    "sv": "Exempel: en urskiljbar, mindre kompakt cellgrupp"
+  },
+  "Условно: слой клеток менее равномерный": {
+    "en": "Illustrative: a less uniform cell layer",
+    "uk": "Умовно: шар клітин менш рівномірний",
+    "sv": "Exempel: ett mindre jämnt cellager"
+  },
+  "В примере оба морфологических компонента имеют категорию B. Это описание заданных признаков, а не заключение о потенциале": {
+    "en": "Both morphological components are category B in this example. This describes predefined features, not a conclusion about potential",
+    "uk": "У прикладі обидва морфологічні компоненти мають категорію B. Це опис заданих ознак, а не висновок про потенціал",
+    "sv": "Båda morfologiska komponenterna har kategori B i exemplet. Det beskriver fördefinierade egenskaper, inte en slutsats om potential"
+  },
+  "Условно: компактная группа клеток": {
+    "en": "Illustrative: a compact group of cells",
+    "uk": "Умовно: компактна група клітин",
+    "sv": "Exempel: en kompakt cellgrupp"
+  },
+  "В примере внутренняя клеточная масса имеет категорию A, трофэктодерма — B. Эти признаки можно сопоставить по отдельности": {
+    "en": "In this example, the inner cell mass is category A and the trophectoderm is category B. These features can be compared separately",
+    "uk": "У прикладі внутрішня клітинна маса має категорію A, трофектодерма — B. Ці ознаки можна зіставити окремо",
+    "sv": "I exemplet har den inre cellmassan kategori A och trofektodermet kategori B. Dessa egenskaper kan jämföras var för sig"
+  },
+  "Начало выхода из оболочки": {
+    "en": "Beginning to hatch",
+    "uk": "Початок виходу з оболонки",
+    "sv": "Påbörjad kläckning"
+  },
+  "Условно: равномерный слой клеток": {
+    "en": "Illustrative: a uniform cell layer",
+    "uk": "Умовно: рівномірний шар клітин",
+    "sv": "Exempel: ett jämnt cellager"
+  },
+  "В примере оба морфологических компонента имеют категорию A. Высокий условный балл иллюстрирует ранжирование и не является рекомендацией к переносу": {
+    "en": "Both morphological components are category A in this example. The high illustrative score demonstrates ranking and is not a recommendation for transfer",
+    "uk": "У прикладі обидва морфологічні компоненти мають категорію A. Високий умовний бал ілюструє ранжування та не є рекомендацією до перенесення",
+    "sv": "Båda morfologiska komponenterna har kategori A i exemplet. Den höga exempelpoängen illustrerar rangordning och är ingen rekommendation för återföring"
+  },
+  "Полная бластоциста": {
+    "en": "Full blastocyst",
+    "uk": "Повна бластоциста",
+    "sv": "Full blastocyst"
+  },
+  "В примере задана стадия 3 и категории B для обоих компонентов. Отдельный этап развития не определяет клинический исход": {
+    "en": "This example uses stage 3 and category B for both components. A single developmental stage does not determine the clinical outcome",
+    "uk": "У прикладі задано стадію 3 та категорію B для обох компонентів. Окремий етап розвитку не визначає клінічний результат",
+    "sv": "Exemplet har stadium 3 och kategori B för båda komponenterna. Ett enskilt utvecklingsstadium avgör inte det kliniska utfallet"
+  },
+  "Условно: малочисленный слой клеток": {
+    "en": "Illustrative: a cell layer with few cells",
+    "uk": "Умовно: нечисленний шар клітин",
+    "sv": "Exempel: ett cellager med få celler"
+  },
+  "В примере категории внутренней клеточной массы и трофэктодермы различаются. Для интерпретации реального случая необходимы исходные наблюдения": {
+    "en": "In this example, the inner cell mass and trophectoderm categories differ. Interpreting a real case requires the original observations",
+    "uk": "У прикладі категорії внутрішньої клітинної маси та трофектодерми відрізняються. Для інтерпретації реального випадку потрібні вихідні спостереження",
+    "sv": "I exemplet skiljer sig kategorierna för den inre cellmassan och trofektodermet. För att tolka ett verkligt fall krävs ursprungliga observationer"
+  },
+  "Обзор синтетического случая": {
+    "en": "Synthetic case overview",
+    "uk": "Огляд синтетичного випадку",
+    "sv": "Översikt av syntetiskt fall"
+  },
+  "Сравнение эмбрионов": {
+    "en": "Embryo comparison",
+    "uk": "Порівняння ембріонів",
+    "sv": "Jämförelse av embryon"
+  },
+  "Объяснимый отчёт": {
+    "en": "Explainable report",
+    "uk": "Пояснюваний звіт",
+    "sv": "Förklarbar rapport"
+  },
+  "Синтетический пример: пять эмбрионов, заданные признаки и условные баллы. AI-модель не запускалась": {
+    "en": "Synthetic example: five embryos, predefined features and illustrative scores. No AI model has been run",
+    "uk": "Синтетичний приклад: п’ять ембріонів, задані ознаки та умовні бали. AI-модель не запускалася",
+    "sv": "Syntetiskt exempel: fem embryon, fördefinierade egenskaper och exempelpoäng. Ingen AI-modell har körts"
+  },
+  "Выбор эмбриона": {
+    "en": "Embryo selection",
+    "uk": "Вибір ембріона",
+    "sv": "Val av embryo"
+  },
+  "Выбрать эмбрион": {
+    "en": "Select embryo",
+    "uk": "Обрати ембріон",
+    "sv": "Välj embryo"
+  },
+  "условный балл": {
+    "en": "illustrative score",
+    "uk": "умовний бал",
+    "sv": "exempelpoäng"
+  },
+  "из 100, демо": {
+    "en": "out of 100, demo",
+    "uk": "зі 100, демо",
+    "sv": "av 100, demo"
+  },
+  "День 5 · демо": {
+    "en": "Day 5 · demo",
+    "uk": "День 5 · демо",
+    "sv": "Dag 5 · demo"
+  },
+  "МОРФОЛОГИЯ": {
+    "en": "MORPHOLOGY",
+    "uk": "МОРФОЛОГІЯ",
+    "sv": "MORFOLOGI"
+  },
+  "демо": {
+    "en": "demo",
+    "uk": "демо",
+    "sv": "demo"
+  },
+  "Условная схема бластоцисты": {
+    "en": "Illustrative blastocyst diagram",
+    "uk": "Умовна схема бластоцисти",
+    "sv": "Schematisk bild av blastocyst"
+  },
+  "Учебная схема: оболочка, внутренняя клеточная масса, трофэктодерма и полость. Не медицинское изображение, не реконструкция и не в масштабе": {
+    "en": "Educational diagram: zona pellucida, inner cell mass, trophectoderm and cavity. Not a medical image, not a reconstruction and not to scale",
+    "uk": "Навчальна схема: оболонка, внутрішня клітинна маса, трофектодерма та порожнина. Не медичне зображення, не реконструкція та не в масштабі",
+    "sv": "Pedagogisk schemabild: zona pellucida, inre cellmassa, trofektoderm och hålrum. Ingen medicinsk bild, ingen rekonstruktion och inte skalenlig"
+  },
+  "Внутренняя": {
+    "en": "Inner",
+    "uk": "Внутрішня",
+    "sv": "Inre"
+  },
+  "клеточная масса": {
+    "en": "cell mass",
+    "uk": "клітинна маса",
+    "sv": "cellmassa"
+  },
+  "Трофэктодерма": {
+    "en": "Trophectoderm",
+    "uk": "Трофектодерма",
+    "sv": "Trofektoderm"
+  },
+  "Оболочка": {
+    "en": "Zona pellucida",
+    "uk": "Оболонка",
+    "sv": "Zona pellucida"
+  },
+  "Полость": {
+    "en": "Cavity",
+    "uk": "Порожнина",
+    "sv": "Hålrum"
+  },
+  "СХЕМА · НЕ В МАСШТАБЕ": {
+    "en": "DIAGRAM · NOT TO SCALE",
+    "uk": "СХЕМА · НЕ В МАСШТАБІ",
+    "sv": "SCHEMABILD · EJ SKALENLIG"
+  },
+  "Клеточная масса": {
+    "en": "Cell mass",
+    "uk": "Клітинна маса",
+    "sv": "Cellmassa"
+  },
+  "Условная схема, не снимок и не 3D-реконструкция. Категории заданы для демонстрации": {
+    "en": "Illustrative diagram, not an image or a 3D reconstruction. Categories are predefined for demonstration",
+    "uk": "Умовна схема, не знімок і не 3D-реконструкція. Категорії задані для демонстрації",
+    "sv": "Schematisk illustration, inte ett foto eller en 3D-rekonstruktion. Kategorierna är fördefinierade för demonstrationen"
+  },
+  "Выделить компонент схемы": {
+    "en": "Highlight a diagram component",
+    "uk": "Виділити компонент схеми",
+    "sv": "Markera en del av schemabilden"
+  },
+  "Вся схема": {
+    "en": "Whole diagram",
+    "uk": "Уся схема",
+    "sv": "Hela schemabilden"
+  },
+  "ДЕМОНСТРАЦИОННАЯ ОЦЕНКА": {
+    "en": "DEMONSTRATION ASSESSMENT",
+    "uk": "ДЕМОНСТРАЦІЙНА ОЦІНКА",
+    "sv": "DEMONSTRATIONSBEDÖMNING"
+  },
+  "Условный балл": {
+    "en": "Illustrative score",
+    "uk": "Умовний бал",
+    "sv": "Exempelpoäng"
+  },
+  "задано вручную": {
+    "en": "set manually",
+    "uk": "задано вручну",
+    "sv": "manuellt angivet"
+  },
+  "Число для демонстрации сравнения": {
+    "en": "A number used to demonstrate comparison",
+    "uk": "Число для демонстрації порівняння",
+    "sv": "Ett tal som används för att visa jämförelsen"
+  },
+  "Не вероятность имплантации, беременности или рождения ребёнка": {
+    "en": "Not the probability of implantation, pregnancy or live birth",
+    "uk": "Не ймовірність імплантації, вагітності чи народження дитини",
+    "sv": "Ingen sannolikhet för implantation, graviditet eller levande födsel"
+  },
+  "Уверенность модели": {
+    "en": "Model confidence",
+    "uk": "Упевненість моделі",
+    "sv": "Modellens säkerhet"
+  },
+  "Не рассчитана": {
+    "en": "Not calculated",
+    "uk": "Не розрахована",
+    "sv": "Inte beräknad"
+  },
+  "В демо нет результата модели и оценки её калибровки": {
+    "en": "This demo has no model output or calibration assessment",
+    "uk": "У демо немає результату моделі та оцінки її калібрування",
+    "sv": "Demon innehåller inga modellresultat eller någon bedömning av kalibrering"
+  },
+  "Открыть объяснимый отчёт": {
+    "en": "Open explainable report",
+    "uk": "Відкрити пояснюваний звіт",
+    "sv": "Öppna förklarbar rapport"
+  },
+  "ОБЗОР СЛУЧАЯ": {
+    "en": "CASE OVERVIEW",
+    "uk": "ОГЛЯД ВИПАДКУ",
+    "sv": "FALLÖVERSIKT"
+  },
+  "Пять эмбрионов. Один случай": {
+    "en": "Five embryos. One case",
+    "uk": "П’ять ембріонів. Один випадок",
+    "sv": "Fem embryon. Ett fall"
+  },
+  "Выберите эмбрион для разбора оценки": {
+    "en": "Select an embryo to explore the assessment",
+    "uk": "Оберіть ембріон для розбору оцінки",
+    "sv": "Välj ett embryo för att utforska bedömningen"
+  },
+  "Сведения о синтетическом случае": {
+    "en": "Synthetic case information",
+    "uk": "Відомості про синтетичний випадок",
+    "sv": "Information om det syntetiska fallet"
+  },
+  "СЛУЧАЙ": {
+    "en": "CASE",
+    "uk": "ВИПАДОК",
+    "sv": "FALL"
+  },
+  "Происхождение": {
+    "en": "Origin",
+    "uk": "Походження",
+    "sv": "Ursprung"
+  },
+  "Полностью синтетический": {
+    "en": "Entirely synthetic",
+    "uk": "Повністю синтетичний",
+    "sv": "Helt syntetiskt"
+  },
+  "Набор": {
+    "en": "Set",
+    "uk": "Набір",
+    "sv": "Uppsättning"
+  },
+  "эмбрионов": {
+    "en": "embryos",
+    "uk": "ембріонів",
+    "sv": "embryon"
+  },
+  "Этап": {
+    "en": "Stage",
+    "uk": "Етап",
+    "sv": "Fas"
+  },
+  "День": {
+    "en": "Day",
+    "uk": "День",
+    "sv": "Dag"
+  },
+  "задан в сценарии": {
+    "en": "predefined in the scenario",
+    "uk": "задано в сценарії",
+    "sv": "fördefinierat i scenariot"
+  },
+  "Состав данных": {
+    "en": "Available data",
+    "uk": "Склад даних",
+    "sv": "Tillgängliga data"
+  },
+  "ПРИМЕР ОБЪЯСНЕНИЯ": {
+    "en": "EXAMPLE EXPLANATION",
+    "uk": "ПРИКЛАД ПОЯСНЕННЯ",
+    "sv": "EXEMPEL PÅ FÖRKLARING"
+  },
+  "Что стоит за признаками": {
+    "en": "Behind the features",
+    "uk": "Що стоїть за ознаками",
+    "sv": "Bakom egenskaperna"
+  },
+  "Стадия · демо": {
+    "en": "Stage · demo",
+    "uk": "Стадія · демо",
+    "sv": "Stadium · demo"
+  },
+  "Клеточная масса · демо": {
+    "en": "Cell mass · demo",
+    "uk": "Клітинна маса · демо",
+    "sv": "Cellmassa · demo"
+  },
+  "Трофэктодерма · демо": {
+    "en": "Trophectoderm · demo",
+    "uk": "Трофектодерма · демо",
+    "sv": "Trofektoderm · demo"
+  },
+  "Сравнить с другими эмбрионами": {
+    "en": "Compare with other embryos",
+    "uk": "Порівняти з іншими ембріонами",
+    "sv": "Jämför med andra embryon"
+  },
+  "ИСТОЧНИКИ И ПРОБЕЛЫ": {
+    "en": "SOURCES AND GAPS",
+    "uk": "ДЖЕРЕЛА ТА ПРОГАЛИНИ",
+    "sv": "KÄLLOR OCH LUCKOR"
+  },
+  "Какие данные доступны": {
+    "en": "What data are available",
+    "uk": "Які дані доступні",
+    "sv": "Vilka data finns tillgängliga"
+  },
+  "Заданные признаки": {
+    "en": "Predefined features",
+    "uk": "Задані ознаки",
+    "sv": "Fördefinierade egenskaper"
+  },
+  "Пять условных морфологических оценок и демонстрационные баллы": {
+    "en": "Five illustrative morphology assessments and demonstration scores",
+    "uk": "П’ять умовних морфологічних оцінок і демонстраційні бали",
+    "sv": "Fem exempel på morfologibedömningar och demonstrationspoäng"
+  },
+  "В демо": {
+    "en": "In the demo",
+    "uk": "У демо",
+    "sv": "I demon"
+  },
+  "Изображения и": {
+    "en": "Images and",
+    "uk": "Зображення та",
+    "sv": "Bilder och"
+  },
+  "Микроскопических снимков и последовательности кадров нет. Показана только схема": {
+    "en": "No microscopy images or image sequences are available. Only a diagram is shown",
+    "uk": "Мікроскопічних знімків і послідовності кадрів немає. Показана лише схема",
+    "sv": "Inga mikroskopibilder eller bildserier finns. Endast en schemabild visas"
+  },
+  "Отсутствуют": {
+    "en": "Not available",
+    "uk": "Відсутні",
+    "sv": "Saknas"
+  },
+  "Клинический контекст": {
+    "en": "Clinical context",
+    "uk": "Клінічний контекст",
+    "sv": "Kliniskt sammanhang"
+  },
+  "Нет истории пациента, результатов лечения, генетических данных или исходов": {
+    "en": "No patient history, treatment results, genetic data or outcomes",
+    "uk": "Немає історії пацієнта, результатів лікування, генетичних даних чи результатів вагітності",
+    "sv": "Ingen patienthistorik, behandlingsresultat, genetiska data eller utfall"
+  },
+  "Отсутствует": {
+    "en": "Not available",
+    "uk": "Відсутній",
+    "sv": "Saknas"
+  },
+  "Приём файлов и анализ реальных медицинских данных в этом демо недоступны": {
+    "en": "File upload and analysis of real medical data are unavailable in this demo",
+    "uk": "Приймання файлів та аналіз реальних медичних даних у цьому демо недоступні",
+    "sv": "Uppladdning av filer och analys av verkliga medicinska data är inte tillgängliga i demon"
+  },
+  "СРАВНЕНИЕ": {
+    "en": "COMPARISON",
+    "uk": "ПОРІВНЯННЯ",
+    "sv": "JÄMFÖRELSE"
+  },
+  "Пять эмбрионов. Разные признаки": {
+    "en": "Five embryos. Different features",
+    "uk": "П’ять ембріонів. Різні ознаки",
+    "sv": "Fem embryon. Olika egenskaper"
+  },
+  "Сопоставьте заданные характеристики. Порядок по баллам не является клинической рекомендацией": {
+    "en": "Compare the predefined characteristics. Ranking by score is not a clinical recommendation",
+    "uk": "Зіставте задані характеристики. Порядок за балами не є клінічною рекомендацією",
+    "sv": "Jämför de fördefinierade egenskaperna. Rangordning efter poäng är ingen klinisk rekommendation"
+  },
+  "Все эмбрионы": {
+    "en": "All embryos",
+    "uk": "Усі ембріони",
+    "sv": "Alla embryon"
+  },
+  "Все значения синтетические": {
+    "en": "All values are synthetic",
+    "uk": "Усі значення синтетичні",
+    "sv": "Alla värden är syntetiska"
+  },
+  "Порядок": {
+    "en": "Sort order",
+    "uk": "Порядок",
+    "sv": "Sortering"
+  },
+  "По номеру": {
+    "en": "By number",
+    "uk": "За номером",
+    "sv": "Efter nummer"
+  },
+  "По условному баллу": {
+    "en": "By illustrative score",
+    "uk": "За умовним балом",
+    "sv": "Efter exempelpoäng"
+  },
+  "Прокрутите таблицу вправо, чтобы увидеть все признаки": {
+    "en": "Scroll the table to the right to see all features",
+    "uk": "Прокрутіть таблицю праворуч, щоб побачити всі ознаки",
+    "sv": "Rulla tabellen åt höger för att se alla egenskaper"
+  },
+  "Таблица сравнения пяти синтетических эмбрионов": {
+    "en": "Comparison table for five synthetic embryos",
+    "uk": "Таблиця порівняння п’яти синтетичних ембріонів",
+    "sv": "Jämförelsetabell för fem syntetiska embryon"
+  },
+  "Все морфологические категории и баллы заданы вручную для демонстрации": {
+    "en": "All morphology categories and scores are set manually for demonstration",
+    "uk": "Усі морфологічні категорії та бали задані вручну для демонстрації",
+    "sv": "Alla morfologiska kategorier och poäng är manuellt angivna för demonstrationen"
+  },
+  "Стадия": {
+    "en": "Stage",
+    "uk": "Стадія",
+    "sv": "Stadium"
+  },
+  "демо · из": {
+    "en": "demo · out of",
+    "uk": "демо · зі",
+    "sv": "demo · av"
+  },
+  "Действие": {
+    "en": "Action",
+    "uk": "Дія",
+    "sv": "Åtgärd"
+  },
+  "Открыть отчёт эмбриона": {
+    "en": "Open report for embryo",
+    "uk": "Відкрити звіт ембріона",
+    "sv": "Öppna rapport för embryo"
+  },
+  "Условные баллы не вычисляются из морфологии и не отражают вероятность клинического исхода": {
+    "en": "Illustrative scores are not calculated from morphology and do not represent the probability of a clinical outcome",
+    "uk": "Умовні бали не обчислюються з морфології та не відображають імовірність клінічного результату",
+    "sv": "Exempelpoängen beräknas inte utifrån morfologi och återspeglar inte sannolikheten för ett kliniskt utfall"
+  },
+  "СРАВНЕНИЕ РЯДОМ": {
+    "en": "SIDE-BY-SIDE COMPARISON",
+    "uk": "ПОРІВНЯННЯ ПОРУЧ",
+    "sv": "JÄMFÖRELSE SIDA VID SIDA"
+  },
+  "Рассмотреть различия": {
+    "en": "Examine the differences",
+    "uk": "Розглянути відмінності",
+    "sv": "Undersök skillnaderna"
+  },
+  "Сбросить пару": {
+    "en": "Reset pair",
+    "uk": "Скинути пару",
+    "sv": "Återställ paret"
+  },
+  "слева": {
+    "en": "on the left",
+    "uk": "ліворуч",
+    "sv": "till vänster"
+  },
+  "справа": {
+    "en": "on the right",
+    "uk": "праворуч",
+    "sv": "till höger"
+  },
+  "морфология · демо": {
+    "en": "morphology · demo",
+    "uk": "морфологія · демо",
+    "sv": "morfologi · demo"
+  },
+  "балл / 100 · демо": {
+    "en": "score / 100 · demo",
+    "uk": "бал / 100 · демо",
+    "sv": "poäng / 100 · demo"
+  },
+  "Внутренняя клеточная масса · демо": {
+    "en": "Inner cell mass · demo",
+    "uk": "Внутрішня клітинна маса · демо",
+    "sv": "Inre cellmassa · demo"
+  },
+  "стадия": {
+    "en": "stage",
+    "uk": "стадія",
+    "sv": "stadium"
+  },
+  "и": {
+    "en": "and",
+    "uk": "і",
+    "sv": "och"
+  },
+  "трофэктодерма": {
+    "en": "trophectoderm",
+    "uk": "трофектодерма",
+    "sv": "trofektoderm"
+  },
+  "различаются": {
+    "en": "differences in",
+    "uk": "відрізняються",
+    "sv": "skillnader i"
+  },
+  "заданные морфологические категории совпадают": {
+    "en": "the predefined morphology categories match",
+    "uk": "задані морфологічні категорії збігаються",
+    "sv": "de fördefinierade morfologiska kategorierna är lika"
+  },
+  "Это сравнение синтетических признаков, не оценка клинической значимости различий": {
+    "en": "This compares synthetic features, not the clinical significance of the differences",
+    "uk": "Це порівняння синтетичних ознак, а не оцінка клінічної значущості відмінностей",
+    "sv": "Detta jämför syntetiska egenskaper, inte skillnadernas kliniska betydelse"
+  },
+  "ОБЪЯСНИМЫЙ ОТЧЁТ": {
+    "en": "EXPLAINABLE REPORT",
+    "uk": "ПОЯСНЮВАНИЙ ЗВІТ",
+    "sv": "FÖRKLARBAR RAPPORT"
+  },
+  "Пример структуры отчёта · Не медицинское заключение": {
+    "en": "Example report structure · Not a medical assessment",
+    "uk": "Приклад структури звіту · Не медичний висновок",
+    "sv": "Exempel på rapportstruktur · Ingen medicinsk bedömning"
+  },
+  "КРАТКОЕ ОПИСАНИЕ": {
+    "en": "SUMMARY",
+    "uk": "КОРОТКИЙ ОПИС",
+    "sv": "SAMMANFATTNING"
+  },
+  "Задан вручную": {
+    "en": "Set manually",
+    "uk": "Задано вручну",
+    "sv": "Manuellt angivet"
+  },
+  "Балл не является вероятностью имплантации, беременности или рождения ребёнка. Он не вычисляется из показанных признаков": {
+    "en": "The score is not a probability of implantation, pregnancy or live birth. It is not calculated from the features shown",
+    "uk": "Бал не є ймовірністю імплантації, вагітності чи народження дитини. Він не обчислюється з показаних ознак",
+    "sv": "Poängen är ingen sannolikhet för implantation, graviditet eller levande födsel. Den beräknas inte utifrån de visade egenskaperna"
+  },
+  "ПРИМЕР ФАКТОРОВ ДЛЯ ОБЪЯСНЕНИЯ": {
+    "en": "EXAMPLE EXPLANATORY FACTORS",
+    "uk": "ПРИКЛАД ЧИННИКІВ ДЛЯ ПОЯСНЕННЯ",
+    "sv": "EXEMPEL PÅ FÖRKLARANDE FAKTORER"
+  },
+  "От признака к контексту": {
+    "en": "From feature to context",
+    "uk": "Від ознаки до контексту",
+    "sv": "Från egenskap till sammanhang"
+  },
+  "Заданные наблюдения иллюстрируют форму объяснения. Это не вычисленные вклады AI-модели в оценку": {
+    "en": "Predefined observations illustrate the explanation format. These are not calculated contributions of an AI model to the score",
+    "uk": "Задані спостереження ілюструють форму пояснення. Це не обчислені внески AI-моделі в оцінку",
+    "sv": "Fördefinierade observationer visar förklaringens format. De är inte beräknade bidrag från en AI-modell till poängen"
+  },
+  "Стадия развития": {
+    "en": "Developmental stage",
+    "uk": "Стадія розвитку",
+    "sv": "Utvecklingsstadium"
+  },
+  "Стадия указана в синтетическом сценарии; исходных кадров для её проверки нет": {
+    "en": "The stage is predefined in the synthetic scenario; no original images are available to verify it",
+    "uk": "Стадію вказано в синтетичному сценарії; вихідних кадрів для її перевірки немає",
+    "sv": "Stadiet är fördefinierat i det syntetiska scenariot; det finns inga ursprungliga bilder för att verifiera det"
+  },
+  "Внутренняя клеточная масса": {
+    "en": "Inner cell mass",
+    "uk": "Внутрішня клітинна маса",
+    "sv": "Inre cellmassa"
+  },
+  "Категория задана вручную, а не получена при анализе изображения": {
+    "en": "The category is set manually, not derived from image analysis",
+    "uk": "Категорію задано вручну, а не отримано під час аналізу зображення",
+    "sv": "Kategorin är manuellt angiven och kommer inte från bildanalys"
+  },
+  "Это условное описание наружного клеточного слоя на учебной схеме": {
+    "en": "This is an illustrative description of the outer cell layer in an educational diagram",
+    "uk": "Це умовний опис зовнішнього клітинного шару на навчальній схемі",
+    "sv": "Detta är en exempelbeskrivning av det yttre cellagret i en pedagogisk schemabild"
+  },
+  "Динамика и клинические данные": {
+    "en": "Development and clinical data",
+    "uk": "Динаміка та клінічні дані",
+    "sv": "Utveckling och kliniska data"
+  },
+  "Не представлены. В отчёте нет анализа клеточных делений, истории лечения или клинических исходов": {
+    "en": "Not provided. The report contains no analysis of cell divisions, treatment history or clinical outcomes",
+    "uk": "Не представлені. У звіті немає аналізу клітинних поділів, історії лікування чи клінічних результатів",
+    "sv": "Saknas. Rapporten innehåller ingen analys av celldelningar, behandlingshistorik eller kliniska utfall"
+  },
+  "УВЕРЕННОСТЬ И ОГРАНИЧЕНИЯ": {
+    "en": "CONFIDENCE AND LIMITATIONS",
+    "uk": "УПЕВНЕНІСТЬ І ОБМЕЖЕННЯ",
+    "sv": "SÄKERHET OCH BEGRÄNSNINGAR"
+  },
+  "Границы этого результата": {
+    "en": "Limits of this result",
+    "uk": "Межі цього результату",
+    "sv": "Resultatets begränsningar"
+  },
+  "Модель не запускалась. Показателя уверенности и подтверждённой калибровки нет; условный балл не заменяет их": {
+    "en": "No model has been run. There is no confidence measure or verified calibration; the illustrative score does not replace them",
+    "uk": "Модель не запускалася. Показника впевненості та підтвердженого калібрування немає; умовний бал їх не замінює",
+    "sv": "Ingen modell har körts. Det finns inget mått på modellens säkerhet eller verifierad kalibrering; exempelpoängen ersätter inte dessa"
+  },
+  "Вымышленный случай не связан с реальным пациентом": {
+    "en": "This fictional case has no connection to a real patient",
+    "uk": "Вигаданий випадок не пов’язаний із реальним пацієнтом",
+    "sv": "Det fiktiva fallet har ingen koppling till en verklig patient"
+  },
+  "Все категории и баллы заданы для демонстрации интерфейса": {
+    "en": "All categories and scores are predefined to demonstrate the interface",
+    "uk": "Усі категорії та бали задані для демонстрації інтерфейсу",
+    "sv": "Alla kategorier och poäng är fördefinierade för att visa gränssnittet"
+  },
+  "Схема не воспроизводит медицинское изображение": {
+    "en": "The diagram does not reproduce a medical image",
+    "uk": "Схема не відтворює медичного зображення",
+    "sv": "Schemabilden återger ingen medicinsk bild"
+  },
+  "Нет time-lapse, клинического контекста, генетических данных и исходов": {
+    "en": "No time-lapse, clinical context, genetic data or outcomes are available",
+    "uk": "Немає time-lapse, клінічного контексту, генетичних даних і результатів",
+    "sv": "Det saknas time-lapse, kliniskt sammanhang, genetiska data och utfall"
+  },
+  "Демо не подтверждает качество прогноза или клиническую эффективность": {
+    "en": "This demo does not establish prediction quality or clinical effectiveness",
+    "uk": "Демо не підтверджує якості прогнозу чи клінічної ефективності",
+    "sv": "Demon styrker varken prognoskvalitet eller klinisk effekt"
+  },
+  "РОЛЬ СПЕЦИАЛИСТА": {
+    "en": "THE SPECIALIST’S ROLE",
+    "uk": "РОЛЬ ФАХІВЦЯ",
+    "sv": "SPECIALISTENS ROLL"
+  },
+  "Анализ поддерживает": {
+    "en": "Analysis supports",
+    "uk": "Аналіз підтримує",
+    "sv": "Analysen ger stöd"
+  },
+  "Специалист решает": {
+    "en": "The specialist decides",
+    "uk": "Фахівець вирішує",
+    "sv": "Specialisten beslutar"
+  },
+  "Окончательное клиническое решение принимает квалифицированный эмбриолог или врач с учётом полного контекста случая": {
+    "en": "A qualified embryologist or physician makes the final clinical decision, taking the full case context into account",
+    "uk": "Остаточне клінічне рішення ухвалює кваліфікований ембріолог або лікар з урахуванням повного контексту випадку",
+    "sv": "En kvalificerad embryolog eller läkare fattar det slutliga kliniska beslutet med hänsyn till hela fallets sammanhang"
+  },
+  "Этот отчёт предназначен только для знакомства с интерфейсом": {
+    "en": "This report is only intended to demonstrate the interface",
+    "uk": "Цей звіт призначений лише для ознайомлення з інтерфейсом",
+    "sv": "Rapporten är endast avsedd för att utforska gränssnittet"
+  },
+  "Экспорт не подключён": {
+    "en": "Export is not connected",
+    "uk": "Експорт не підключено",
+    "sv": "Export är inte ansluten"
+  },
+  "В демо отчёт доступен на экране. Медицинский PDF или файл для системы клиники не формируется": {
+    "en": "In this demo, the report is available on screen. No medical PDF or file for a clinic system is generated",
+    "uk": "У демо звіт доступний на екрані. Медичний PDF або файл для системи клініки не формується",
+    "sv": "I demon visas rapporten på skärmen. Ingen medicinsk PDF eller fil för ett kliniksystem skapas"
+  },
+  "Вернуться к сравнению": {
+    "en": "Back to comparison",
+    "uk": "Повернутися до порівняння",
+    "sv": "Tillbaka till jämförelsen"
+  },
+  "Выбран эмбрион": {
+    "en": "Selected embryo",
+    "uk": "Обрано ембріон",
+    "sv": "Valt embryo"
+  },
+  "Признаки и отчёт обновлены": {
+    "en": "Features and report updated",
+    "uk": "Ознаки та звіт оновлено",
+    "sv": "Egenskaper och rapport har uppdaterats"
+  },
+  "Пара сброшена: E–02 и": {
+    "en": "Pair reset: E–02 and",
+    "uk": "Пару скинуто: E–02 і",
+    "sv": "Paret återställt: E–02 och"
+  },
+  "Эмбрионы расположены по убыванию условного балла": {
+    "en": "Embryos sorted by illustrative score, highest first",
+    "uk": "Ембріони впорядковано за спаданням умовного бала",
+    "sv": "Embryona är sorterade efter exempelpoäng, högst först"
+  },
+  "Эмбрионы расположены по номеру": {
+    "en": "Embryos sorted by number",
+    "uk": "Ембріони впорядковано за номером",
+    "sv": "Embryona är sorterade efter nummer"
+  },
+  "Открыт отчёт эмбриона": {
+    "en": "Report opened for embryo",
+    "uk": "Відкрито звіт ембріона",
+    "sv": "Rapport öppnad för embryo"
+  },
+  "Страница не найдена": {
+    "en": "Page not found",
+    "uk": "Сторінку не знайдено",
+    "sv": "Sidan hittades inte"
+  },
+  "Здесь пока нет страницы": {
+    "en": "There is no page here yet",
+    "uk": "Тут поки немає сторінки",
+    "sv": "Här finns ingen sida ännu"
+  },
+  "Вернитесь к описанию платформы или откройте демонстрационный случай": {
+    "en": "Return to the platform description or open the demonstration case",
+    "uk": "Поверніться до опису платформи або відкрийте демонстраційний випадок",
+    "sv": "Gå tillbaka till plattformsbeskrivningen eller öppna demonstrationsfallet"
+  },
+  "На главную": {
+    "en": "Back to home",
+    "uk": "На головну",
+    "sv": "Till startsidan"
+  }
+}
